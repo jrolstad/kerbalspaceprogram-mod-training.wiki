@@ -82,4 +82,7 @@ namespace MyKSPProject
 2. Open the KSP.log file to see your message or press ALT+F12 to bring up the in-game debug console
    * See https://forum.kerbalspaceprogram.com/index.php?/topic/83212-how-to-get-support-read-first/ for details on where to find the game logs
 
+# Make your own Mods
+Now that you have learned the basics, start building your own mods. Code examples can be found on the KSP wiki at https://wiki.kerbalspaceprogram.com/wiki/Module_code_examples
+
 _Note: These instructions were taken from the [KSP wiki](https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Creating_your_first_module)_
