@@ -1,5 +1,49 @@
 Now that you have everything setup, let's create your first mod!
 
 # HelloKerbinMod
-Similar to the Hello World tutorials you worked through previously, we are going to create a _Hello, Kerbin_ mod.
-1. 
+Similar to the Hello World tutorials you worked through previously, we are going to create a _Hello, Kerbin_ mod part module.
+
+1. If not already open, ensure you have the **ksp-mod-training.sln** solution open in Visual Studio
+2. Open the MyKspProject and add a new class.  It should look like:
+```c#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+ 
+namespace MyKSPProject
+{
+    public class Class1
+    {
+    }
+}
+```
+3. Part Modules all have one thing in common: They extend the PartModule class. The PartModule class defines a bunch of easy to use and intuitive methods and properties which you must override to do things with your module.  We'll also need to add a using directive for the UnityEngine namespace in order to access debug functionality.  Update your class to look like the following:
+```c#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using UnityEngine;
+ 
+namespace MyKSPProject
+{
+    public class HelloKerbinMod : PartModule
+    {
+    }
+}
+```
+4. When a part module is first loaded, PartModule.OnStart(StartState state) is called. This is where we can set up low-level things like icons.  Let's override OnStart so we can get started.
+```c#
+namespace MyKSPProject
+{
+    public class HelloKerbinMod : PartModule
+    {
+        public override void OnStart(StartState state)
+        {
+        }
+    }
+}
+```
+
+_Note: These instructions were taken from the [KSP wiki](https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Creating_your_first_module)_
