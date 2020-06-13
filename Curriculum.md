@@ -6,4 +6,4 @@ So, you want to start learning how to create your own KSP mods?  The curriculum 
 3. [Install Git so you can use code from this repository](Install-Git)
 3. [Configure your environment for KSP modding](KSP-Environment-Setup)
 4. [Create your first module](Create-First-Module)
-6. Follow more advanced modding tutorials
+6. [Follow more advanced modding tutorials](Advanced-Modding-Tutorials)
