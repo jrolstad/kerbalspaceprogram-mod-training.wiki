@@ -1,7 +1,7 @@
 So, you want to start learning how to create your own KSP mods?  The curriculum below will start at the beginning by building the necessary skills to create a mod and then walk through creating a simple mod that you can use in KSP.
 
 # Steps
-1. [Setup Visual Studio](Visual Studio Setup)
+1. [Setup Visual Studio](Visual-Studio-Setup)
 2. Learn the C# syntax and how to create a simple program
 3. Configure your environment for KSP modding
 4. Create your first module
