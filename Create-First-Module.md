@@ -59,8 +59,22 @@ namespace MyKSPProject
 }
 ```
 
-## Add to Part
+## Add to a Part
 1. Now that we have the HelloKerbin mod doing something, we need to make it availble to the game.  The first thing to do is build the **ksp-mod-training.sln** solution and publish by right-clicking on the solution and selecting 'Publish'.
    * _Publish moves the MyKSPProject.dll into the GameData/MyKSPProject/Plugins/ directory on you machine._
-
+2. If you don't already have the KSP [Module Manager](https://github.com/sarbian/ModuleManager) installed, follow these instructions to do so:
+   1. Download the ModuleManager dll [here](https://ksp.sarbian.com/jenkins/job/ModuleManager/157/artifact/ModuleManager.4.1.3.dll).
+   2. Copy the downloaded file to the GameData/ folder 
+3. In a text editor such as [Notepad++](https://notepad-plus-plus.org/), create a new file at GameData/MyKSPProject/HelloKerbinMod_rcs.cfg with the following content
+```
+@PART[RCSBlock]
+{
+        // Add a new module
+        MODULE
+        {
+                // using the HelloKerbinMod PartModule subclass
+                name = HelloKerbinMod
+        }
+}
+```
 _Note: These instructions were taken from the [KSP wiki](https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Creating_your_first_module)_
