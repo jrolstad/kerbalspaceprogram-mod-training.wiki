@@ -77,4 +77,9 @@ namespace MyKSPProject
         }
 }
 ```
+## Show me Hello, Kerbin!
+1. Open Kerbal Space Program, create a new vessel and add your new part to it.
+2. Open the KSP.log file to see your message or press ALT+F12 to bring up the in-game debug console
+   * See https://forum.kerbalspaceprogram.com/index.php?/topic/83212-how-to-get-support-read-first/ for details on where to find the game logs
+
 _Note: These instructions were taken from the [KSP wiki](https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Creating_your_first_module)_
