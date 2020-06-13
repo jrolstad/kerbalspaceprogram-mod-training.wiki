@@ -2,7 +2,7 @@ Now that you have everything setup, let's create your first mod!
 
 # HelloKerbinMod
 Similar to the Hello World tutorials you worked through previously, we are going to create a _Hello, Kerbin_ mod part module.
-
+## Create the Mod
 1. If not already open, ensure you have the **ksp-mod-training.sln** solution open in Visual Studio
 2. Open the MyKspProject and add a new class.  It should look like:
 ```c#
@@ -33,7 +33,7 @@ namespace MyKSPProject
     }
 }
 ```
-4. When a part module is first loaded, PartModule.OnStart(StartState state) is called. This is where we can set up low-level things like icons.  Let's override OnStart so we can get started.
+4. When a part module is first loaded, PartModule.OnStart(StartState state) is called. This is where we can set up low-level things like icons.  Let's override OnStart so we can get started.  If you want to better understand what OnStart does, see the [Lifecycle of a part module primer](https://forum.kerbalspaceprogram.com/index.php?/topic/145340-the-lifecycle-of-a-part-module-a-primer/)
 ```c#
 namespace MyKSPProject
 {
@@ -45,5 +45,22 @@ namespace MyKSPProject
     }
 }
 ```
+5. For our first step, let's do something simple like adding a _Hello, Kerbin_ entry to the log
+```c#
+namespace MyKSPProject
+{
+    public class HelloKerbinMod : PartModule
+    {
+        public override void OnStart(StartState state)
+        {
+            print("Hello, Kerbin!");
+        }
+    }
+}
+```
+
+## Add to Part
+1. Now that we have the HelloKerbin mod doing something, we need to make it availble to the game.  The first thing to do is build the **ksp-mod-training.sln** solution and publish by right-clicking on the solution and selecting 'Publish'.
+   * _Publish moves the MyKSPProject.dll into the GameData/MyKSPProject/Plugins/ directory on you machine._
 
 _Note: These instructions were taken from the [KSP wiki](https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Creating_your_first_module)_
