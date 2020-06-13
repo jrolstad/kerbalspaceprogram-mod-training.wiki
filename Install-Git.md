@@ -1,0 +1,2 @@
+In order to use the template already setup for this training, you will need to install the [Git Source Control] tool.
+1. For an easy to use Git tool, use GitHub Desktop.  Follow instructions at [GitHub Desktop](https://desktop.github.com/) to install.
