@@ -60,7 +60,7 @@ namespace MyKSPProject
 ```
 
 ## Add to a Part
-1. Now that we have the HelloKerbin mod doing something, we need to make it availble to the game.  The first thing to do is build the **ksp-mod-training.sln** solution and publish it to the folder where KSP knows where to find the game.  To do so, run the **src/publish.ps1** Powershell script as an [Administrator])(https://www.itechtics.com/run-programs-administrator/)
+1. Now that we have the HelloKerbin mod doing something, we need to make it availble to the game.  The first thing to do is build the **ksp-mod-training.sln** solution and publish it to the folder where KSP knows where to find the game.  To do so, run the **src/publish.ps1** Powershell script as an [Administrator](https://www.itechtics.com/run-programs-administrator/)
    * _Publish moves the MyKSPProject.dll into the GameData/MyKSPProject/Plugins/ directory on you machine._
 2. If you don't already have the KSP [Module Manager](https://github.com/sarbian/ModuleManager) installed, follow these instructions to do so:
    1. Download the ModuleManager dll [here](https://ksp.sarbian.com/jenkins/job/ModuleManager/157/artifact/ModuleManager.4.1.3.dll).
